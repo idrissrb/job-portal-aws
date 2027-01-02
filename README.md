@@ -3,7 +3,7 @@
 Infrastructure as code (Terraform) to run the [job-search-portal](https://github.com/idrissrb/job-search-portal),
 a portal of Tunisian job offers classified by machine learning, on AWS in a production-grade way.
 
-> 🚧 Work in progress (January–February 2027).
+> 🚧 Work in progress (January 2027).
 
 ## Planned architecture
 - **Networking:** VPC across 2 availability zones, public and private subnets, Application Load Balancer
