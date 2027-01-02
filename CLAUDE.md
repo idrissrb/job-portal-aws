@@ -6,7 +6,7 @@ At the start of each session, read `~/s2-journey/CLAUDE.md` and this project's r
 ## What this project is
 Production-grade deployment of the job-search-portal (an RT4 ML mini-project built with Fares) on AWS, with all
 infrastructure written as code. Goal: the main CV project for February 2027 internship applications, and hands-on
-prep for the AWS Solutions Architect – Associate exam. **Deadline: working and documented by 2027-02-01** (started 2027-01-02; light during S1 exams until Jan 11, full time after). Essential scope first, bonuses only if ahead.
+prep for the AWS Solutions Architect – Associate exam. **Deadline: working and documented by 2027-02-01** (starts 2027-01-12, right after S1 exams). Essential scope first, bonuses only if ahead.
 
 ## The app being deployed (lives elsewhere)
 - Code: `~/Documents/machine_learning/job-search-portal` → GitHub `idrissrb/job-search-portal`. Co-owned with **Fares**
